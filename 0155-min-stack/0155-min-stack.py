@@ -1,4 +1,4 @@
-class MinStack(object):
+class MinStack:
 
     def __init__(self):
         self.stack=[]
@@ -21,10 +21,3 @@ class MinStack(object):
         
     def getMin(self):
         return self.minStack[-1]
-
-# Your MinStack object will be instantiated and called as such:
-# obj = MinStack()
-# obj.push(value)
-# obj.pop()
-# param_3 = obj.top()
-# param_4 = obj.getMin()
